@@ -1,0 +1,20 @@
+
+# PDF processing
+pymupdf
+
+# Embeddings and numerical operations
+sentence-transformers
+numpy
+
+# Vector search
+faiss-cpu
+
+# Keyword retrieval
+rank-bm25
+
+# LLM integration and configuration
+openai
+python-dotenv
+
+# Testing
+pytest

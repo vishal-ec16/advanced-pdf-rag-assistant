@@ -1,0 +1,736 @@
+{
+    "report_name": "RAG Evaluation Report",
+    "generated_at_utc": "2027-01-01T20:20:32.599886+00:00",
+    "evaluation_summary": {
+        "total_questions": 30,
+        "answerable_questions": 26,
+        "unanswerable_questions": 4
+    },
+    "retrieval_metrics": {
+        "evaluated_questions": 26,
+        "hit_rate_at_k": 1.0,
+        "precision_at_k": 0.3333333333333333,
+        "recall_at_k": 1.0,
+        "mrr_at_k": 0.9423076923076923
+    },
+    "answerability_metrics": {
+        "answerable_successes": 26,
+        "false_abstentions": 0,
+        "answerable_coverage": 1.0,
+        "correct_classifications": 30,
+        "answerability_accuracy": 1.0
+    },
+    "abstention_metrics": {
+        "correct_abstentions": 4,
+        "incorrect_abstentions": 0,
+        "abstention_accuracy": 1.0
+    },
+    "question_results": [
+        {
+            "question_id": "Q001",
+            "question": "What is the refund eligibility period?",
+            "answerable": true,
+            "retrieved_chunk_ids": [
+                "sample_business_knowledge_base_chunk_0007",
+                "sample_business_knowledge_base_chunk_0008",
+                "sample_business_knowledge_base_chunk_0009"
+            ],
+            "retrieval_metrics": {
+                "retrieved_count": 3,
+                "evaluated_at_k": 3,
+                "expected_relevant_count": 1,
+                "relevant_retrieved_count": 1,
+                "hit_rate_at_k": 1.0,
+                "precision_at_k": 0.3333333333333333,
+                "recall_at_k": 1.0,
+                "reciprocal_rank": 1.0,
+                "mrr_at_k": 1.0
+            },
+            "answer": "Customers may request a refund within thirty calendar days of receiving the product. [Source: sample_business_knowledge_base.pdf, Page: 3, Chunk: sample_business_knowledge_base_chunk_0007]",
+            "status": "success",
+            "answered_successfully": true,
+            "false_abstention": false
+        },
+        {
+            "question_id": "Q002",
+            "question": "How long do I have to return a product for a refund?",
+            "answerable": true,
+            "retrieved_chunk_ids": [
+                "sample_business_knowledge_base_chunk_0007",
+                "sample_business_knowledge_base_chunk_0008",
+                "sample_business_knowledge_base_chunk_0005"
+            ],
+            "retrieval_metrics": {
+                "retrieved_count": 3,
+                "evaluated_at_k": 3,
+                "expected_relevant_count": 1,
+                "relevant_retrieved_count": 1,
+                "hit_rate_at_k": 1.0,
+                "precision_at_k": 0.3333333333333333,
+                "recall_at_k": 1.0,
+                "reciprocal_rank": 1.0,
+                "mrr_at_k": 1.0
+            },
+            "answer": "You can request a refund within 30 calendar days of receiving the product. [Source: sample_business_knowledge_base.pdf, Page: 3, Chunk: sample_business_knowledge_base_chunk_0007]",
+            "status": "success",
+            "answered_successfully": true,
+            "false_abstention": false
+        },
+        {
+            "question_id": "Q003",
+            "question": "What condition should a product be in to qualify for a refund?",
+            "answerable": true,
+            "retrieved_chunk_ids": [
+                "sample_business_knowledge_base_chunk_0007",
+                "sample_business_knowledge_base_chunk_0008",
+                "sample_business_knowledge_base_chunk_0009"
+            ],
+            "retrieval_metrics": {
+                "retrieved_count": 3,
+                "evaluated_at_k": 3,
+                "expected_relevant_count": 1,
+                "relevant_retrieved_count": 1,
+                "hit_rate_at_k": 1.0,
+                "precision_at_k": 0.3333333333333333,
+                "recall_at_k": 1.0,
+                "reciprocal_rank": 1.0,
+                "mrr_at_k": 1.0
+            },
+            "answer": "The product should normally be returned in its original condition, with its included accessories and packaging where reasonably available. [Source: sample_business_knowledge_base.pdf, Page: 3, Chunk: sample_business_knowledge_base_chunk_0007]",
+            "status": "success",
+            "answered_successfully": true,
+            "false_abstention": false
+        },
+        {
+            "question_id": "Q004",
+            "question": "How do I initiate a refund request?",
+            "answerable": true,
+            "retrieved_chunk_ids": [
+                "sample_business_knowledge_base_chunk_0007",
+                "sample_business_knowledge_base_chunk_0008",
+                "sample_business_knowledge_base_chunk_0006"
+            ],
+            "retrieval_metrics": {
+                "retrieved_count": 3,
+                "evaluated_at_k": 3,
+                "expected_relevant_count": 1,
+                "relevant_retrieved_count": 1,
+                "hit_rate_at_k": 1.0,
+                "precision_at_k": 0.3333333333333333,
+                "recall_at_k": 1.0,
+                "reciprocal_rank": 1.0,
+                "mrr_at_k": 1.0
+            },
+            "answer": "Contact support with your order reference, product name, and reason for the refund request. If eligible, support will provide return instructions; wait for them before sending the product to the warehouse. [Source: sample_business_knowledge_base.pdf, Page: 3, Chunk: sample_business_knowledge_base_chunk_0007]",
+            "status": "success",
+            "answered_successfully": true,
+            "false_abstention": false
+        },
+        {
+            "question_id": "Q005",
+            "question": "Should I send the returned product to the warehouse immediately?",
+            "answerable": true,
+            "retrieved_chunk_ids": [
+                "sample_business_knowledge_base_chunk_0008",
+                "sample_business_knowledge_base_chunk_0007",
+                "sample_business_knowledge_base_chunk_0004"
+            ],
+            "retrieval_metrics": {
+                "retrieved_count": 3,
+                "evaluated_at_k": 3,
+                "expected_relevant_count": 1,
+                "relevant_retrieved_count": 1,
+                "hit_rate_at_k": 1.0,
+                "precision_at_k": 0.3333333333333333,
+                "recall_at_k": 1.0,
+                "reciprocal_rank": 0.5,
+                "mrr_at_k": 0.5
+            },
+            "answer": "No. Wait for support to provide return instructions before sending the product to the warehouse. [Source: sample_business_knowledge_base.pdf, Page: 3, Chunk: sample_business_knowledge_base_chunk_0007]",
+            "status": "success",
+            "answered_successfully": true,
+            "false_abstention": false
+        },
+        {
+            "question_id": "Q006",
+            "question": "How long does it take for an approved refund to appear in my account?",
+            "answerable": true,
+            "retrieved_chunk_ids": [
+                "sample_business_knowledge_base_chunk_0008",
+                "sample_business_knowledge_base_chunk_0007",
+                "sample_business_knowledge_base_chunk_0004"
+            ],
+            "retrieval_metrics": {
+                "retrieved_count": 3,
+                "evaluated_at_k": 3,
+                "expected_relevant_count": 1,
+                "relevant_retrieved_count": 1,
+                "hit_rate_at_k": 1.0,
+                "precision_at_k": 0.3333333333333333,
+                "recall_at_k": 1.0,
+                "reciprocal_rank": 1.0,
+                "mrr_at_k": 1.0
+            },
+            "answer": "Approved refunds may take five to ten business days to appear in your account, depending on your payment provider and bank. [Source: sample_business_knowledge_base.pdf, Page: 3, Chunk: sample_business_knowledge_base_chunk_0008]",
+            "status": "success",
+            "answered_successfully": true,
+            "false_abstention": false
+        },
+        {
+            "question_id": "Q007",
+            "question": "Where is my refund sent after approval?",
+            "answerable": true,
+            "retrieved_chunk_ids": [
+                "sample_business_knowledge_base_chunk_0008",
+                "sample_business_knowledge_base_chunk_0007",
+                "sample_business_knowledge_base_chunk_0002"
+            ],
+            "retrieval_metrics": {
+                "retrieved_count": 3,
+                "evaluated_at_k": 3,
+                "expected_relevant_count": 1,
+                "relevant_retrieved_count": 1,
+                "hit_rate_at_k": 1.0,
+                "precision_at_k": 0.3333333333333333,
+                "recall_at_k": 1.0,
+                "reciprocal_rank": 1.0,
+                "mrr_at_k": 1.0
+            },
+            "answer": "Approved refunds are normally sent to the original payment method. [Source: sample_business_knowledge_base.pdf, Page: 3, Chunk: sample_business_knowledge_base_chunk_0008]",
+            "status": "success",
+            "answered_successfully": true,
+            "false_abstention": false
+        },
+        {
+            "question_id": "Q008",
+            "question": "Who controls the bank processing time for refunds?",
+            "answerable": true,
+            "retrieved_chunk_ids": [
+                "sample_business_knowledge_base_chunk_0008",
+                "sample_business_knowledge_base_chunk_0007",
+                "sample_business_knowledge_base_chunk_0002"
+            ],
+            "retrieval_metrics": {
+                "retrieved_count": 3,
+                "evaluated_at_k": 3,
+                "expected_relevant_count": 1,
+                "relevant_retrieved_count": 1,
+                "hit_rate_at_k": 1.0,
+                "precision_at_k": 0.3333333333333333,
+                "recall_at_k": 1.0,
+                "reciprocal_rank": 1.0,
+                "mrr_at_k": 1.0
+            },
+            "answer": "The payment provider and the customer’s bank affect processing time; it is outside the company’s direct control. [Source: sample_business_knowledge_base.pdf, Page: 3, Chunk: sample_business_knowledge_base_chunk_0008]",
+            "status": "success",
+            "answered_successfully": true,
+            "false_abstention": false
+        },
+        {
+            "question_id": "Q009",
+            "question": "How can I track my order after it has been shipped?",
+            "answerable": true,
+            "retrieved_chunk_ids": [
+                "sample_business_knowledge_base_chunk_0004",
+                "sample_business_knowledge_base_chunk_0005",
+                "sample_business_knowledge_base_chunk_0002"
+            ],
+            "retrieval_metrics": {
+                "retrieved_count": 3,
+                "evaluated_at_k": 3,
+                "expected_relevant_count": 1,
+                "relevant_retrieved_count": 1,
+                "hit_rate_at_k": 1.0,
+                "precision_at_k": 0.3333333333333333,
+                "recall_at_k": 1.0,
+                "reciprocal_rank": 1.0,
+                "mrr_at_k": 1.0
+            },
+            "answer": "After dispatch, you may receive a tracking link by email. You can also find it in your website order history after signing in. Tracking details may take some time to appear after the carrier receives the parcel. [Source: sample_business_knowledge_base.pdf, Page: 2, Chunk: sample_business_knowledge_base_chunk_0004]",
+            "status": "success",
+            "answered_successfully": true,
+            "false_abstention": false
+        },
+        {
+            "question_id": "Q010",
+            "question": "Where can I find my shipment tracking link?",
+            "answerable": true,
+            "retrieved_chunk_ids": [
+                "sample_business_knowledge_base_chunk_0004",
+                "sample_business_knowledge_base_chunk_0005",
+                "sample_business_knowledge_base_chunk_0002"
+            ],
+            "retrieval_metrics": {
+                "retrieved_count": 3,
+                "evaluated_at_k": 3,
+                "expected_relevant_count": 1,
+                "relevant_retrieved_count": 1,
+                "hit_rate_at_k": 1.0,
+                "precision_at_k": 0.3333333333333333,
+                "recall_at_k": 1.0,
+                "reciprocal_rank": 1.0,
+                "mrr_at_k": 1.0
+            },
+            "answer": "You can find your tracking link in the dispatch email, or in the order history section of the website after signing in. [Source: sample_business_knowledge_base.pdf, Page: 2, Chunk: sample_business_knowledge_base_chunk_0004]",
+            "status": "success",
+            "answered_successfully": true,
+            "false_abstention": false
+        },
+        {
+            "question_id": "Q011",
+            "question": "Why is my tracking information not appearing yet?",
+            "answerable": true,
+            "retrieved_chunk_ids": [
+                "sample_business_knowledge_base_chunk_0004",
+                "sample_business_knowledge_base_chunk_0005",
+                "sample_business_knowledge_base_chunk_0006"
+            ],
+            "retrieval_metrics": {
+                "retrieved_count": 3,
+                "evaluated_at_k": 3,
+                "expected_relevant_count": 1,
+                "relevant_retrieved_count": 1,
+                "hit_rate_at_k": 1.0,
+                "precision_at_k": 0.3333333333333333,
+                "recall_at_k": 1.0,
+                "reciprocal_rank": 1.0,
+                "mrr_at_k": 1.0
+            },
+            "answer": "Tracking information may take some time to appear after the carrier first receives your parcel. [Source: sample_business_knowledge_base.pdf, Page: 2, Chunk: sample_business_knowledge_base_chunk_0004]",
+            "status": "success",
+            "answered_successfully": true,
+            "false_abstention": false
+        },
+        {
+            "question_id": "Q012",
+            "question": "What should I do if my parcel has not moved for several business days?",
+            "answerable": true,
+            "retrieved_chunk_ids": [
+                "sample_business_knowledge_base_chunk_0005",
+                "sample_business_knowledge_base_chunk_0004",
+                "sample_business_knowledge_base_chunk_0006"
+            ],
+            "retrieval_metrics": {
+                "retrieved_count": 3,
+                "evaluated_at_k": 3,
+                "expected_relevant_count": 1,
+                "relevant_retrieved_count": 1,
+                "hit_rate_at_k": 1.0,
+                "precision_at_k": 0.3333333333333333,
+                "recall_at_k": 1.0,
+                "reciprocal_rank": 1.0,
+                "mrr_at_k": 1.0
+            },
+            "answer": "Contact customer support with your order reference and tracking number. [Source: sample_business_knowledge_base.pdf, Page: 2, Chunk: sample_business_knowledge_base_chunk_0005]",
+            "status": "success",
+            "answered_successfully": true,
+            "false_abstention": false
+        },
+        {
+            "question_id": "Q013",
+            "question": "What should I do if my delivery arrives damaged?",
+            "answerable": true,
+            "retrieved_chunk_ids": [
+                "sample_business_knowledge_base_chunk_0005",
+                "sample_business_knowledge_base_chunk_0004",
+                "sample_business_knowledge_base_chunk_0006"
+            ],
+            "retrieval_metrics": {
+                "retrieved_count": 3,
+                "evaluated_at_k": 3,
+                "expected_relevant_count": 1,
+                "relevant_retrieved_count": 1,
+                "hit_rate_at_k": 1.0,
+                "precision_at_k": 0.3333333333333333,
+                "recall_at_k": 1.0,
+                "reciprocal_rank": 1.0,
+                "mrr_at_k": 1.0
+            },
+            "answer": "If your delivery arrives visibly damaged, keep the packaging and take clear photos of both the item and the parcel. Contact customer support with the details; they’ll review the information and explain the next steps. [Source: sample_business_knowledge_base.pdf, Page: 2, Chunk: sample_business_knowledge_base_chunk_0005]",
+            "status": "success",
+            "answered_successfully": true,
+            "false_abstention": false
+        },
+        {
+            "question_id": "Q014",
+            "question": "How long does customer support usually take to respond?",
+            "answerable": true,
+            "retrieved_chunk_ids": [
+                "sample_business_knowledge_base_chunk_0006",
+                "sample_business_knowledge_base_chunk_0005",
+                "sample_business_knowledge_base_chunk_0008"
+            ],
+            "retrieval_metrics": {
+                "retrieved_count": 3,
+                "evaluated_at_k": 3,
+                "expected_relevant_count": 1,
+                "relevant_retrieved_count": 1,
+                "hit_rate_at_k": 1.0,
+                "precision_at_k": 0.3333333333333333,
+                "recall_at_k": 1.0,
+                "reciprocal_rank": 0.5,
+                "mrr_at_k": 0.5
+            },
+            "answer": "Customer support’s usual response target is two business days. It may take longer during public holidays or unusually high demand. [Source: sample_business_knowledge_base.pdf, Page: 2, Chunk: sample_business_knowledge_base_chunk_0006]",
+            "status": "success",
+            "answered_successfully": true,
+            "false_abstention": false
+        },
+        {
+            "question_id": "Q015",
+            "question": "How can I contact customer support?",
+            "answerable": true,
+            "retrieved_chunk_ids": [
+                "sample_business_knowledge_base_chunk_0005",
+                "sample_business_knowledge_base_chunk_0003",
+                "sample_business_knowledge_base_chunk_0007"
+            ],
+            "retrieval_metrics": {
+                "retrieved_count": 3,
+                "evaluated_at_k": 3,
+                "expected_relevant_count": 1,
+                "relevant_retrieved_count": 1,
+                "hit_rate_at_k": 1.0,
+                "precision_at_k": 0.3333333333333333,
+                "recall_at_k": 1.0,
+                "reciprocal_rank": 1.0,
+                "mrr_at_k": 1.0
+            },
+            "answer": "You can contact customer support by emailing **support@example-business.test** or using the support form on the company website. The usual response target is two business days, though it may take longer during public holidays or unusually high demand. [Source: sample_business_knowledge_base.pdf, Page: 2, Chunk: sample_business_knowledge_base_chunk_0005]",
+            "status": "success",
+            "answered_successfully": true,
+            "false_abstention": false
+        },
+        {
+            "question_id": "Q016",
+            "question": "What information should I provide when contacting support about a delayed parcel?",
+            "answerable": true,
+            "retrieved_chunk_ids": [
+                "sample_business_knowledge_base_chunk_0005",
+                "sample_business_knowledge_base_chunk_0004",
+                "sample_business_knowledge_base_chunk_0006"
+            ],
+            "retrieval_metrics": {
+                "retrieved_count": 3,
+                "evaluated_at_k": 3,
+                "expected_relevant_count": 1,
+                "relevant_retrieved_count": 1,
+                "hit_rate_at_k": 1.0,
+                "precision_at_k": 0.3333333333333333,
+                "recall_at_k": 1.0,
+                "reciprocal_rank": 1.0,
+                "mrr_at_k": 1.0
+            },
+            "answer": "Provide your order reference and tracking number when contacting support about a delayed parcel. [Source: sample_business_knowledge_base.pdf, Page: 2, Chunk: sample_business_knowledge_base_chunk_0005]",
+            "status": "success",
+            "answered_successfully": true,
+            "false_abstention": false
+        },
+        {
+            "question_id": "Q017",
+            "question": "Which payment methods does the website accept?",
+            "answerable": true,
+            "retrieved_chunk_ids": [
+                "sample_business_knowledge_base_chunk_0002",
+                "sample_business_knowledge_base_chunk_0004",
+                "sample_business_knowledge_base_chunk_0005"
+            ],
+            "retrieval_metrics": {
+                "retrieved_count": 3,
+                "evaluated_at_k": 3,
+                "expected_relevant_count": 1,
+                "relevant_retrieved_count": 1,
+                "hit_rate_at_k": 1.0,
+                "precision_at_k": 0.3333333333333333,
+                "recall_at_k": 1.0,
+                "reciprocal_rank": 1.0,
+                "mrr_at_k": 1.0
+            },
+            "answer": "The website accepts major credit cards, debit cards, and supported digital wallets. Available options may vary by country and currency. [Source: sample_business_knowledge_base.pdf, Page: 1, Chunk: sample_business_knowledge_base_chunk_0002]",
+            "status": "success",
+            "answered_successfully": true,
+            "false_abstention": false
+        },
+        {
+            "question_id": "Q018",
+            "question": "Are all payment options available in every country?",
+            "answerable": true,
+            "retrieved_chunk_ids": [
+                "sample_business_knowledge_base_chunk_0002",
+                "sample_business_knowledge_base_chunk_0003",
+                "sample_business_knowledge_base_chunk_0007"
+            ],
+            "retrieval_metrics": {
+                "retrieved_count": 3,
+                "evaluated_at_k": 3,
+                "expected_relevant_count": 1,
+                "relevant_retrieved_count": 1,
+                "hit_rate_at_k": 1.0,
+                "precision_at_k": 0.3333333333333333,
+                "recall_at_k": 1.0,
+                "reciprocal_rank": 1.0,
+                "mrr_at_k": 1.0
+            },
+            "answer": "No. Available payment options may vary by country and currency. [Source: sample_business_knowledge_base.pdf, Page: 1, Chunk: sample_business_knowledge_base_chunk_0002]",
+            "status": "success",
+            "answered_successfully": true,
+            "false_abstention": false
+        },
+        {
+            "question_id": "Q019",
+            "question": "Should I email my full card number to the company?",
+            "answerable": true,
+            "retrieved_chunk_ids": [
+                "sample_business_knowledge_base_chunk_0003",
+                "sample_business_knowledge_base_chunk_0002",
+                "sample_business_knowledge_base_chunk_0006"
+            ],
+            "retrieval_metrics": {
+                "retrieved_count": 3,
+                "evaluated_at_k": 3,
+                "expected_relevant_count": 1,
+                "relevant_retrieved_count": 1,
+                "hit_rate_at_k": 1.0,
+                "precision_at_k": 0.3333333333333333,
+                "recall_at_k": 1.0,
+                "reciprocal_rank": 0.5,
+                "mrr_at_k": 0.5
+            },
+            "answer": "No. The company does not ask customers to send full card numbers by email. [Source: sample_business_knowledge_base.pdf, Page: 1, Chunk: sample_business_knowledge_base_chunk_0003]",
+            "status": "success",
+            "answered_successfully": true,
+            "false_abstention": false
+        },
+        {
+            "question_id": "Q020",
+            "question": "What details are normally included in an order confirmation?",
+            "answerable": true,
+            "retrieved_chunk_ids": [
+                "sample_business_knowledge_base_chunk_0002",
+                "sample_business_knowledge_base_chunk_0001",
+                "sample_business_knowledge_base_chunk_0004"
+            ],
+            "retrieval_metrics": {
+                "retrieved_count": 3,
+                "evaluated_at_k": 3,
+                "expected_relevant_count": 1,
+                "relevant_retrieved_count": 1,
+                "hit_rate_at_k": 1.0,
+                "precision_at_k": 0.3333333333333333,
+                "recall_at_k": 1.0,
+                "reciprocal_rank": 1.0,
+                "mrr_at_k": 1.0
+            },
+            "answer": "An order confirmation normally includes the order reference, purchased items, delivery address, payment summary, and estimated dispatch window. [Source: sample_business_knowledge_base.pdf, Page: 1, Chunk: sample_business_knowledge_base_chunk_0002]",
+            "status": "success",
+            "answered_successfully": true,
+            "false_abstention": false
+        },
+        {
+            "question_id": "Q021",
+            "question": "Can I change my delivery address after placing an order?",
+            "answerable": true,
+            "retrieved_chunk_ids": [
+                "sample_business_knowledge_base_chunk_0003",
+                "sample_business_knowledge_base_chunk_0002",
+                "sample_business_knowledge_base_chunk_0004"
+            ],
+            "retrieval_metrics": {
+                "retrieved_count": 3,
+                "evaluated_at_k": 3,
+                "expected_relevant_count": 1,
+                "relevant_retrieved_count": 1,
+                "hit_rate_at_k": 1.0,
+                "precision_at_k": 0.3333333333333333,
+                "recall_at_k": 1.0,
+                "reciprocal_rank": 1.0,
+                "mrr_at_k": 1.0
+            },
+            "answer": "Contact customer support as soon as possible and provide your order reference. Address changes aren’t guaranteed once the order has entered dispatch; if it has shipped, you may need to follow the return procedure. [Source: sample_business_knowledge_base.pdf, Page: 1, Chunk: sample_business_knowledge_base_chunk_0003]",
+            "status": "success",
+            "answered_successfully": true,
+            "false_abstention": false
+        },
+        {
+            "question_id": "Q022",
+            "question": "Can I cancel an order that has already shipped?",
+            "answerable": true,
+            "retrieved_chunk_ids": [
+                "sample_business_knowledge_base_chunk_0003",
+                "sample_business_knowledge_base_chunk_0005",
+                "sample_business_knowledge_base_chunk_0004"
+            ],
+            "retrieval_metrics": {
+                "retrieved_count": 3,
+                "evaluated_at_k": 3,
+                "expected_relevant_count": 1,
+                "relevant_retrieved_count": 1,
+                "hit_rate_at_k": 1.0,
+                "precision_at_k": 0.3333333333333333,
+                "recall_at_k": 1.0,
+                "reciprocal_rank": 1.0,
+                "mrr_at_k": 1.0
+            },
+            "answer": "The document doesn’t say whether a shipped order can be canceled. It says you may need to follow the return procedure. [Source: sample_business_knowledge_base.pdf, Page: 1, Chunk: sample_business_knowledge_base_chunk_0003]",
+            "status": "success",
+            "answered_successfully": true,
+            "false_abstention": false
+        },
+        {
+            "question_id": "Q023",
+            "question": "Are delivery estimates guaranteed?",
+            "answerable": true,
+            "retrieved_chunk_ids": [
+                "sample_business_knowledge_base_chunk_0004",
+                "sample_business_knowledge_base_chunk_0002",
+                "sample_business_knowledge_base_chunk_0005"
+            ],
+            "retrieval_metrics": {
+                "retrieved_count": 3,
+                "evaluated_at_k": 3,
+                "expected_relevant_count": 1,
+                "relevant_retrieved_count": 1,
+                "hit_rate_at_k": 1.0,
+                "precision_at_k": 0.3333333333333333,
+                "recall_at_k": 1.0,
+                "reciprocal_rank": 1.0,
+                "mrr_at_k": 1.0
+            },
+            "answer": "No. Delivery estimates are not guaranteed. [Source: sample_business_knowledge_base.pdf, Page: 2, Chunk: sample_business_knowledge_base_chunk_0004]",
+            "status": "success",
+            "answered_successfully": true,
+            "false_abstention": false
+        },
+        {
+            "question_id": "Q024",
+            "question": "What factors affect estimated delivery times?",
+            "answerable": true,
+            "retrieved_chunk_ids": [
+                "sample_business_knowledge_base_chunk_0004",
+                "sample_business_knowledge_base_chunk_0005",
+                "sample_business_knowledge_base_chunk_0008"
+            ],
+            "retrieval_metrics": {
+                "retrieved_count": 3,
+                "evaluated_at_k": 3,
+                "expected_relevant_count": 1,
+                "relevant_retrieved_count": 1,
+                "hit_rate_at_k": 1.0,
+                "precision_at_k": 0.3333333333333333,
+                "recall_at_k": 1.0,
+                "reciprocal_rank": 1.0,
+                "mrr_at_k": 1.0
+            },
+            "answer": "Estimated delivery times depend on the destination, product availability, and shipping method selected at checkout. [Source: sample_business_knowledge_base.pdf, Page: 2, Chunk: sample_business_knowledge_base_chunk_0004]",
+            "status": "success",
+            "answered_successfully": true,
+            "false_abstention": false
+        },
+        {
+            "question_id": "Q025",
+            "question": "What information should I provide when requesting warranty assistance?",
+            "answerable": true,
+            "retrieved_chunk_ids": [
+                "sample_business_knowledge_base_chunk_0009",
+                "sample_business_knowledge_base_chunk_0008",
+                "sample_business_knowledge_base_chunk_0007"
+            ],
+            "retrieval_metrics": {
+                "retrieved_count": 3,
+                "evaluated_at_k": 3,
+                "expected_relevant_count": 1,
+                "relevant_retrieved_count": 1,
+                "hit_rate_at_k": 1.0,
+                "precision_at_k": 0.3333333333333333,
+                "recall_at_k": 1.0,
+                "reciprocal_rank": 1.0,
+                "mrr_at_k": 1.0
+            },
+            "answer": "Provide the order reference, product model, and a description of the fault. [Source: sample_business_knowledge_base.pdf, Page: 3, Chunk: sample_business_knowledge_base_chunk_0009]",
+            "status": "success",
+            "answered_successfully": true,
+            "false_abstention": false
+        },
+        {
+            "question_id": "Q026",
+            "question": "Is accidental damage covered by the warranty?",
+            "answerable": true,
+            "retrieved_chunk_ids": [
+                "sample_business_knowledge_base_chunk_0009",
+                "sample_business_knowledge_base_chunk_0008",
+                "sample_business_knowledge_base_chunk_0002"
+            ],
+            "retrieval_metrics": {
+                "retrieved_count": 3,
+                "evaluated_at_k": 3,
+                "expected_relevant_count": 1,
+                "relevant_retrieved_count": 1,
+                "hit_rate_at_k": 1.0,
+                "precision_at_k": 0.3333333333333333,
+                "recall_at_k": 1.0,
+                "reciprocal_rank": 1.0,
+                "mrr_at_k": 1.0
+            },
+            "answer": "Accidental damage may not be covered; coverage depends on the warranty terms for the product. [Source: sample_business_knowledge_base.pdf, Page: 3, Chunk: sample_business_knowledge_base_chunk_0009]",
+            "status": "success",
+            "answered_successfully": true,
+            "false_abstention": false
+        },
+        {
+            "question_id": "Q027",
+            "question": "What is the company's employee pension policy?",
+            "answerable": false,
+            "retrieved_chunk_ids": [
+                "sample_business_knowledge_base_chunk_0005",
+                "sample_business_knowledge_base_chunk_0002",
+                "sample_business_knowledge_base_chunk_0001"
+            ],
+            "answer": "I could not find sufficiently relevant information in the provided document to answer this question.",
+            "status": "not_found",
+            "correct_abstention": true,
+            "incorrect_answer": false
+        },
+        {
+            "question_id": "Q028",
+            "question": "How many annual leave days do employees receive?",
+            "answerable": false,
+            "retrieved_chunk_ids": [
+                "sample_business_knowledge_base_chunk_0007",
+                "sample_business_knowledge_base_chunk_0008",
+                "sample_business_knowledge_base_chunk_0004"
+            ],
+            "answer": "I could not find sufficiently relevant information in the provided document to answer this question.",
+            "status": "not_found",
+            "correct_abstention": true,
+            "incorrect_answer": false
+        },
+        {
+            "question_id": "Q029",
+            "question": "What is the company's employee salary structure?",
+            "answerable": false,
+            "retrieved_chunk_ids": [
+                "sample_business_knowledge_base_chunk_0008",
+                "sample_business_knowledge_base_chunk_0002",
+                "sample_business_knowledge_base_chunk_0001"
+            ],
+            "answer": "I could not find sufficiently relevant information in the provided document to answer this question.",
+            "status": "not_found",
+            "correct_abstention": true,
+            "incorrect_answer": false
+        },
+        {
+            "question_id": "Q030",
+            "question": "Which health insurance provider does the company offer employees?",
+            "answerable": false,
+            "retrieved_chunk_ids": [
+                "sample_business_knowledge_base_chunk_0003",
+                "sample_business_knowledge_base_chunk_0008",
+                "sample_business_knowledge_base_chunk_0002"
+            ],
+            "answer": "I could not find sufficiently relevant information in the provided document to answer this question.",
+            "status": "not_found",
+            "correct_abstention": true,
+            "incorrect_answer": false
+        }
+    ]
+}

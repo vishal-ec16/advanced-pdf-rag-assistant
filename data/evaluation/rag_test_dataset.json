@@ -1,0 +1,279 @@
+
+{
+  "dataset_name": "Advanced PDF RAG Evaluation Dataset",
+  "version": "1.0",
+  "description": "Thirty evaluation questions for testing retrieval, query rewriting, reranking, answer generation and abstention using the sample business knowledge base.",
+  "total_questions": 30,
+  "test_cases": [
+    {
+      "id": "Q001",
+      "question": "What is the refund eligibility period?",
+      "expected_answer": "Customers may request a refund within thirty calendar days of receiving the product.",
+      "expected_source_pages": [3],
+      "expected_chunk_ids": ["sample_business_knowledge_base_chunk_0007"],
+      "answerable": true,
+      "category": "refund_policy"
+    },
+    {
+      "id": "Q002",
+      "question": "How long do I have to return a product for a refund?",
+      "expected_answer": "Eligible refund requests can be made within thirty calendar days of receiving the product.",
+      "expected_source_pages": [3],
+      "expected_chunk_ids": ["sample_business_knowledge_base_chunk_0007"],
+      "answerable": true,
+      "category": "paraphrased_question"
+    },
+    {
+      "id": "Q003",
+      "question": "What condition should a product be in to qualify for a refund?",
+      "expected_answer": "The product should normally be returned in its original condition, with included accessories and packaging where reasonably available.",
+      "expected_source_pages": [3],
+      "expected_chunk_ids": ["sample_business_knowledge_base_chunk_0007"],
+      "answerable": true,
+      "category": "refund_policy"
+    },
+    {
+      "id": "Q004",
+      "question": "How do I initiate a refund request?",
+      "expected_answer": "Customers should contact support with their order reference, product name and reason for the request.",
+      "expected_source_pages": [3],
+      "expected_chunk_ids": ["sample_business_knowledge_base_chunk_0007"],
+      "answerable": true,
+      "category": "refund_procedure"
+    },
+    {
+      "id": "Q005",
+      "question": "Should I send the returned product to the warehouse immediately?",
+      "expected_answer": "No. Customers should wait for return instructions from support before sending the product to the warehouse.",
+      "expected_source_pages": [3],
+      "expected_chunk_ids": ["sample_business_knowledge_base_chunk_0007"],
+      "answerable": true,
+      "category": "refund_procedure"
+    },
+    {
+      "id": "Q006",
+      "question": "How long does it take for an approved refund to appear in my account?",
+      "expected_answer": "Funds may take five to ten business days to appear, depending on the payment provider and bank.",
+      "expected_source_pages": [3],
+      "expected_chunk_ids": ["sample_business_knowledge_base_chunk_0008"],
+      "answerable": true,
+      "category": "refund_processing"
+    },
+    {
+      "id": "Q007",
+      "question": "Where is my refund sent after approval?",
+      "expected_answer": "Approved refunds are normally issued using the original payment method.",
+      "expected_source_pages": [3],
+      "expected_chunk_ids": ["sample_business_knowledge_base_chunk_0008"],
+      "answerable": true,
+      "category": "refund_processing"
+    },
+    {
+      "id": "Q008",
+      "question": "Who controls the bank processing time for refunds?",
+      "expected_answer": "Bank processing time is outside the company's direct control.",
+      "expected_source_pages": [3],
+      "expected_chunk_ids": ["sample_business_knowledge_base_chunk_0008"],
+      "answerable": true,
+      "category": "refund_processing"
+    },
+    {
+      "id": "Q009",
+      "question": "How can I track my order after it has been shipped?",
+      "expected_answer": "Customers may receive a tracking link by email after dispatch or access it from their website order history after signing in.",
+      "expected_source_pages": [2],
+      "expected_chunk_ids": ["sample_business_knowledge_base_chunk_0004"],
+      "answerable": true,
+      "category": "order_tracking"
+    },
+    {
+      "id": "Q010",
+      "question": "Where can I find my shipment tracking link?",
+      "expected_answer": "The tracking link may be sent by email after dispatch and can also be accessed from the website order history after signing in.",
+      "expected_source_pages": [2],
+      "expected_chunk_ids": ["sample_business_knowledge_base_chunk_0004"],
+      "answerable": true,
+      "category": "paraphrased_question"
+    },
+    {
+      "id": "Q011",
+      "question": "Why is my tracking information not appearing yet?",
+      "expected_answer": "Tracking information may take some time to appear after the carrier first receives the parcel.",
+      "expected_source_pages": [2],
+      "expected_chunk_ids": ["sample_business_knowledge_base_chunk_0004"],
+      "answerable": true,
+      "category": "order_tracking"
+    },
+    {
+      "id": "Q012",
+      "question": "What should I do if my parcel has not moved for several business days?",
+      "expected_answer": "Customers should contact support with their order reference and tracking number.",
+      "expected_source_pages": [2],
+      "expected_chunk_ids": ["sample_business_knowledge_base_chunk_0005"],
+      "answerable": true,
+      "category": "shipping_problem"
+    },
+    {
+      "id": "Q013",
+      "question": "What should I do if my delivery arrives damaged?",
+      "expected_answer": "Customers should retain the packaging and provide clear photographs of the item and parcel to support.",
+      "expected_source_pages": [2],
+      "expected_chunk_ids": ["sample_business_knowledge_base_chunk_0005"],
+      "answerable": true,
+      "category": "shipping_problem"
+    },
+    {
+      "id": "Q014",
+      "question": "How long does customer support usually take to respond?",
+      "expected_answer": "The usual response target is two business days, although public holidays and unusually high demand may cause delays.",
+      "expected_source_pages": [2],
+      "expected_chunk_ids": ["sample_business_knowledge_base_chunk_0005"],
+      "answerable": true,
+      "category": "customer_support"
+    },
+    {
+      "id": "Q015",
+      "question": "How can I contact customer support?",
+      "expected_answer": "Customers can contact support by email at support@example-business.test or through the support form on the company website.",
+      "expected_source_pages": [2],
+      "expected_chunk_ids": ["sample_business_knowledge_base_chunk_0005"],
+      "answerable": true,
+      "category": "customer_support"
+    },
+    {
+      "id": "Q016",
+      "question": "What information should I provide when contacting support about a delayed parcel?",
+      "expected_answer": "Customers should provide their order reference and tracking number.",
+      "expected_source_pages": [2],
+      "expected_chunk_ids": ["sample_business_knowledge_base_chunk_0005"],
+      "answerable": true,
+      "category": "customer_support"
+    },
+    {
+      "id": "Q017",
+      "question": "Which payment methods does the website accept?",
+      "expected_answer": "The website accepts major credit cards, debit cards and supported digital wallets.",
+      "expected_source_pages": [1],
+      "expected_chunk_ids": ["sample_business_knowledge_base_chunk_0002"],
+      "answerable": true,
+      "category": "payment_methods"
+    },
+    {
+      "id": "Q018",
+      "question": "Are all payment options available in every country?",
+      "expected_answer": "No. Available payment options may vary by country and currency.",
+      "expected_source_pages": [1],
+      "expected_chunk_ids": ["sample_business_knowledge_base_chunk_0002"],
+      "answerable": true,
+      "category": "payment_methods"
+    },
+    {
+      "id": "Q019",
+      "question": "Should I email my full card number to the company?",
+      "expected_answer": "No. The company does not ask customers to send full card numbers or security codes by email.",
+      "expected_source_pages": [1],
+      "expected_chunk_ids": ["sample_business_knowledge_base_chunk_0002"],
+      "answerable": true,
+      "category": "payment_security"
+    },
+    {
+      "id": "Q020",
+      "question": "What details are normally included in an order confirmation?",
+      "expected_answer": "The confirmation normally includes the order reference, purchased items, delivery address, payment summary and estimated dispatch window.",
+      "expected_source_pages": [1],
+      "expected_chunk_ids": ["sample_business_knowledge_base_chunk_0002"],
+      "answerable": true,
+      "category": "order_information"
+    },
+    {
+      "id": "Q021",
+      "question": "Can I change my delivery address after placing an order?",
+      "expected_answer": "Customers should contact support as soon as possible with their order reference. Changes cannot be guaranteed after the order enters dispatch.",
+      "expected_source_pages": [1],
+      "expected_chunk_ids": ["sample_business_knowledge_base_chunk_0003"],
+      "answerable": true,
+      "category": "order_changes"
+    },
+    {
+      "id": "Q022",
+      "question": "Can I cancel an order that has already shipped?",
+      "expected_answer": "If an order has already shipped, the customer may need to follow the return procedure.",
+      "expected_source_pages": [1],
+      "expected_chunk_ids": ["sample_business_knowledge_base_chunk_0003"],
+      "answerable": true,
+      "category": "order_changes"
+    },
+    {
+      "id": "Q023",
+      "question": "Are delivery estimates guaranteed?",
+      "expected_answer": "No. An estimated delivery date is not a guaranteed date.",
+      "expected_source_pages": [2],
+      "expected_chunk_ids": ["sample_business_knowledge_base_chunk_0004"],
+      "answerable": true,
+      "category": "shipping_policy"
+    },
+    {
+      "id": "Q024",
+      "question": "What factors affect estimated delivery times?",
+      "expected_answer": "Delivery estimates depend on destination, product availability and the shipping method selected at checkout.",
+      "expected_source_pages": [2],
+      "expected_chunk_ids": ["sample_business_knowledge_base_chunk_0004"],
+      "answerable": true,
+      "category": "shipping_policy"
+    },
+    {
+      "id": "Q025",
+      "question": "What information should I provide when requesting warranty assistance?",
+      "expected_answer": "Customers should provide the order reference, product model and a description of the fault.",
+      "expected_source_pages": [3],
+      "expected_chunk_ids": ["sample_business_knowledge_base_chunk_0009"],
+      "answerable": true,
+      "category": "warranty"
+    },
+    {
+      "id": "Q026",
+      "question": "Is accidental damage covered by the warranty?",
+      "expected_answer": "Accidental damage and normal wear may not be covered. The applicable warranty terms should be confirmed with support.",
+      "expected_source_pages": [3],
+      "expected_chunk_ids": ["sample_business_knowledge_base_chunk_0009"],
+      "answerable": true,
+      "category": "warranty"
+    },
+    {
+      "id": "Q027",
+      "question": "What is the company's employee pension policy?",
+      "expected_answer": "The provided document does not specify an employee pension policy.",
+      "expected_source_pages": [],
+      "expected_chunk_ids": [],
+      "answerable": false,
+      "category": "unanswerable"
+    },
+    {
+      "id": "Q028",
+      "question": "How many annual leave days do employees receive?",
+      "expected_answer": "The provided document does not specify employee annual leave entitlement.",
+      "expected_source_pages": [],
+      "expected_chunk_ids": [],
+      "answerable": false,
+      "category": "unanswerable"
+    },
+    {
+      "id": "Q029",
+      "question": "What is the company's employee salary structure?",
+      "expected_answer": "The provided document does not specify employee salary information.",
+      "expected_source_pages": [],
+      "expected_chunk_ids": [],
+      "answerable": false,
+      "category": "unanswerable"
+    },
+    {
+      "id": "Q030",
+      "question": "Which health insurance provider does the company offer employees?",
+      "expected_answer": "The provided document does not specify an employee health insurance provider.",
+      "expected_source_pages": [],
+      "expected_chunk_ids": [],
+      "answerable": false,
+      "category": "unanswerable"
+    }
+  ]
+}
